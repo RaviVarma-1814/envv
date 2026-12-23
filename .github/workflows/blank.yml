@@ -1,0 +1,11 @@
+name: env
+on: workflow_dispatch
+env: 
+  app_name: ravi
+jobs:
+  build:
+   runs-on: ubuntu-latest
+   steps:
+    - name: env printing
+      run: echo "this is $app_name"
+  
