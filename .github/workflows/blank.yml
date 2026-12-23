@@ -4,6 +4,8 @@ env:
   app_name: ravi
 jobs:
   build:
+   env:
+    app_name: roman
    runs-on: ubuntu-latest
    steps:
     - name: env printing
